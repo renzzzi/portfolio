@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portfolio admin</title>
+<link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap nav">
+    <strong>Portfolio admin</strong>
+    <nav id="tabs" aria-label="Admin" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#profile">About</a>
+      <a href="#messages">Messages</a>
+      <a href="#account">Account</a>
+    </nav>
+    <a class="view-site" href="../">View site</a>
+  </div>
+</header>
+<main class="wrap" id="main"><p>Loading…</p></main>
+<p id="toast" role="status"></p>
+<dialog id="confirm">
+  <p></p>
+  <div class="actions"><button class="button danger" type="button" value="yes">Delete</button><button class="plain" type="button" value="no">Cancel</button></div>
+</dialog>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
